@@ -14,6 +14,8 @@ Entry for the make.fun competition
 
 One sentence, 136 characters — inside the gate of 1–200 characters.
 
+<!-- Revision note: this line won the internal pairwise tournament among candidate one-liners; the 1–200 character gate is checked before submission. -->
+
 ## Why this line
 
 - **Concrete detail:** "30-second voice note" vs "an hour" — a specific, measurable contrast everyone has lived.
